@@ -33,7 +33,7 @@ Reading 32-bit memory content
 ```
 `0x47` Hex = 71 word, tức Stack còn trống ít nhất 71 word trên 96 word được cấp phát, Task chạy đủ với Stack này.
 
-Ảnh PulseView (>= 10 chu kỳ, đọc được giá trị): `![](do_ex1.png)`
+Ảnh PulseView (>= 10 chu kỳ, đọc được giá trị): ![](do_ex1.png)
 |Lần|Thời gian (ms)|
 |--|--|
 |1|81.95|
